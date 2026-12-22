@@ -370,7 +370,7 @@ def combined(gng, go, hymo):
         if not rows:
             print("*Not enough times yet*")
             continue
-        for medal, (score, count, name) in zip(("🥇", "🥈", "🥉", "4.", "5."), rows):
+        for medal, (score, count, name) in zip(("🥇", "🥈", "🥉", "4️⃣", "5️⃣"), rows):
             print(f"{medal} {name}: **{score:.1f}** ({count}/{sources} sites)")
 
 
